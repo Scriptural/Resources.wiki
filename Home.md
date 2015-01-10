@@ -1,9 +1,9 @@
 
-Texts
+## Texts
 https://github.com/blockspeiser/Sefaria-Data
 https://github.com/bibleforge/BibleForgeDB
 
-Interfaces
+## Interfaces
 https://github.com/blockspeiser/Sefaria-Project
 
 ## List of prophets
